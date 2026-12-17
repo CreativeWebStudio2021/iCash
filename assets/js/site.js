@@ -290,8 +290,8 @@
             motionIo.unobserve(group);
           });
         }, {
-          threshold: late ? 0.5 : 0.28,
-          rootMargin: late ? '0px 0px -16% 0px' : '0px 0px -8% 0px'
+          threshold: late ? 0.35 : 0,
+          rootMargin: late ? '0px 0px -10% 0px' : '0px 0px 12% 0px'
         });
         motionIo.observe(group);
       });

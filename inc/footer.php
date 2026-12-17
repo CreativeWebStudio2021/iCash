@@ -56,6 +56,6 @@ $waGeneric = wa_link('Buongiorno, vorrei informazioni sui vostri registratori di
 <script src="https://www.google.com/recaptcha/api.js?render=<?= e(RECAPTCHA_SITE) ?>"></script>
 <script>window.RECAPTCHA_KEY = <?= json_encode(RECAPTCHA_SITE) ?>;</script>
 <?php endif; ?>
-<script src="/assets/js/site.js?v=20261217a"></script>
+<script src="/assets/js/site.js?v=20261217d"></script>
 </body>
 </html>
