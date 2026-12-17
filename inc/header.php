@@ -40,7 +40,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;0,900;1,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/css/style.css?v=20261110a">
+  <link rel="stylesheet" href="/assets/css/style.css?v=20261217a">
   <script>if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('motion');</script>
   <script type="application/ld+json">
   {
@@ -76,7 +76,19 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <nav id="menu" class="nav">
       <a href="/" title="Home iCash" <?= $page === 'home' ? 'aria-current="page"' : '' ?>>Home</a>
       <a href="/azienda" title="L'azienda iCash" <?= $page === 'azienda' ? 'aria-current="page"' : '' ?>>Azienda</a>
-      <a href="/soluzioni" title="Soluzioni per negozi e ristorazione" <?= $page === 'soluzioni' ? 'aria-current="page"' : '' ?>>Soluzioni</a>
+      <?php
+      $navPath = parse_url((string) ($_SERVER['REQUEST_URI'] ?? '/'), PHP_URL_PATH) ?: '/';
+      $navPath = rtrim($navPath, '/') ?: '/';
+      ?>
+      <div class="nav-item">
+        <a href="/soluzioni" title="Soluzioni per negozi e ristorazione" <?= $page === 'soluzioni' ? 'aria-current="page"' : '' ?>>Soluzioni</a>
+        <button type="button" class="nav-sub-toggle" aria-expanded="false" aria-controls="nav-soluzioni" aria-label="Apri il sottomenu Soluzioni"><span aria-hidden="true"></span></button>
+        <div id="nav-soluzioni" class="nav-sub">
+          <a href="/soluzioni" title="Tutte le soluzioni per il punto cassa" <?= $navPath === '/soluzioni' ? 'aria-current="page"' : '' ?>>Tutte le soluzioni</a>
+          <a href="/landing/registratori-telematici" title="Registratori di cassa telematici" <?= $navPath === '/landing/registratori-telematici' ? 'aria-current="page"' : '' ?>>Registratori telematici</a>
+          <a href="/landing/bar-ristoranti" title="Cassa e gestionale per bar e ristoranti" <?= $navPath === '/landing/bar-ristoranti' ? 'aria-current="page"' : '' ?>>Bar e ristoranti</a>
+        </div>
+      </div>
       <a href="/prodotti" title="Catalogo prodotti" <?= $page === 'prodotti' ? 'aria-current="page"' : '' ?>>Prodotti</a>
       <a href="/assistenza" title="Assistenza tecnica" <?= $page === 'assistenza' ? 'aria-current="page"' : '' ?>>Assistenza</a>
       <a href="/aggiornamenti" title="Aggiornamenti su registratori e adempimenti" <?= $page === 'aggiornamenti' ? 'aria-current="page"' : '' ?>>Aggiornamenti</a>

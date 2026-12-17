@@ -17,6 +17,7 @@ if ($row !== null && aggiornamento_is_fisso($row)) {
 
 $error = '';
 $titolo = (string) ($row['titolo'] ?? '');
+$metaTitle = (string) ($row['meta_title'] ?? '');
 $riassunto = (string) ($row['riassunto'] ?? '');
 $testo = (string) ($row['testo'] ?? '');
 $dataPub = (string) ($row['data_pub'] ?? date('Y-m-d'));
@@ -27,6 +28,7 @@ $slug = (string) ($row['slug'] ?? '');
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     admin_csrf_check();
     $titolo = trim((string) ($_POST['titolo'] ?? ''));
+    $metaTitle = trim((string) ($_POST['meta_title'] ?? ''));
     $riassunto = trim((string) ($_POST['riassunto'] ?? ''));
     $testo = trim((string) ($_POST['testo'] ?? ''));
     $dataPub = trim((string) ($_POST['data_pub'] ?? ''));
@@ -52,6 +54,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         try {
             $savedId = aggiornamento_save($row ? (int) $row['id'] : null, [
                 'titolo' => $titolo,
+                'meta_title' => $metaTitle,
                 'riassunto' => $riassunto,
                 'testo' => $testo,
                 'data_pub' => $dataPub,
@@ -93,6 +96,11 @@ admin_layout_start($row ? 'Modifica aggiornamento' : 'Nuovo aggiornamento', 'agg
           <label class="field">
             <span>Titolo</span>
             <input type="text" name="titolo" required maxlength="200" value="<?= e($titolo) ?>">
+          </label>
+          <label class="field">
+            <span>Title SEO <span class="opt">(opzionale)</span></span>
+            <input type="text" name="meta_title" maxlength="52" value="<?= e($metaTitle) ?>">
+            <em class="field-hint">Se vuoto, il title usa il titolo della pagina. Al testo viene aggiunto « | iCash ». L’H1 resta il titolo, lo slug non cambia.</em>
           </label>
           <label class="field">
             <span>Riassunto card <span class="opt">(opzionale)</span></span>

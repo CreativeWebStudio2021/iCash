@@ -3,6 +3,7 @@ declare(strict_types=1);
 require_once __DIR__ . '/inc/config.php';
 require_once __DIR__ . '/inc/prodotti.php';
 require_once __DIR__ . '/inc/aggiornamenti.php';
+require_once __DIR__ . '/inc/banner-apej.php';
 
 $slug = trim((string) ($_GET['slug'] ?? ''));
 $item = aggiornamento_by_slug($slug, true);
@@ -21,6 +22,7 @@ if ($item === null) {
 }
 
 $titolo = (string) $item['titolo'];
+$metaTitle = trim((string) ($item['meta_title'] ?? ''));
 $testo = (string) $item['testo'];
 $img = trim((string) ($item['immagine'] ?? ''));
 $isFisso = aggiornamento_is_fisso($item);
@@ -29,7 +31,7 @@ $altri = aggiornamenti_altri((string) $item['slug'], 5);
 $evidenza = prodotti_evidenza();
 
 $page = 'aggiornamenti';
-$title = $titolo . ' | iCash';
+$title = ($metaTitle !== '' ? $metaTitle : $titolo) . ' | iCash';
 $description = aggiornamento_excerpt($testo, 155);
 $canonicalPath = '/aggiornamento/' . rawurlencode((string) $item['slug']);
 require __DIR__ . '/inc/header.php';
@@ -37,6 +39,11 @@ require __DIR__ . '/inc/header.php';
 ?>
 <?php render_pagetitle($titolo, $dataLabel, [['Home', '/'], ['Aggiornamenti', '/aggiornamenti'], [$titolo, null]], 'info'); ?>
 <section class="section">
+  <?php if ((string) $item['slug'] === apej_banner_slug()): ?>
+  <div class="wrap apej-wrap">
+    <?php render_banner_apej(false); ?>
+  </div>
+  <?php endif; ?>
   <div class="wrap news-detail-layout">
     <article class="news-detail">
       <?php if ($img !== '' && !$isFisso): ?>

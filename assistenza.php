@@ -2,13 +2,13 @@
 declare(strict_types=1);
 require_once __DIR__ . '/inc/config.php';
 $page = 'assistenza';
-$title = 'Assistenza registratori di cassa | iCash';
+$title = 'Assistenza registratori di cassa a Ciampino e Roma | iCash';
 $description = 'Assistenza tecnica iCash su registratori telematici, POS, stampanti e casse automatiche. Come chiedere supporto da Ciampino.';
 $canonicalPath = '/assistenza';
 $waAssistenza = wa_link('Buongiorno, ho bisogno di assistenza tecnica su un sistema di cassa.');
 require __DIR__ . '/inc/header.php';
 ?>
-<?php render_pagetitle('Quando il punto cassa si ferma.', 'Assistenza tecnica, installazione e configurazione su apparecchiature trattate da iCash. Orari e condizioni di contratto si concordano in proposta.', [['Home', '/'], ['Assistenza', null]], 'assistenza'); ?>
+<?php render_pagetitle('Assistenza registratori di cassa a Ciampino e Roma', 'Quando il punto cassa si ferma. Assistenza tecnica, installazione e configurazione su apparecchiature trattate da iCash. Orari e condizioni di contratto si concordano in proposta.', [['Home', '/'], ['Assistenza', null]], 'assistenza'); ?>
 
 <section class="section">
   <div class="wrap assist-layout">

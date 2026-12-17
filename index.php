@@ -3,8 +3,9 @@ declare(strict_types=1);
 require_once __DIR__ . '/inc/config.php';
 require_once __DIR__ . '/inc/prodotti.php';
 require_once __DIR__ . '/inc/aggiornamenti.php';
+require_once __DIR__ . '/inc/banner-apej.php';
 $page = 'home';
-$title = 'Registratori di cassa e POS a Ciampino | iCash';
+$title = 'Registratore di cassa e POS a Ciampino | iCash';
 $description = 'iCash è il partner di fiducia per il registratore di cassa: vendita, noleggio e assistenza per negozi, farmacie, supermercati, bar e ristoranti.';
 $canonicalPath = '/';
 require __DIR__ . '/inc/header.php';
@@ -28,8 +29,8 @@ $homeAggiornamenti = array_slice(
       <div class="hero-grid">
         <div class="hero-copy">
           <p class="hero-kicker">Punto cassa, semplice e veloce</p>
-          <h1>Il tuo partner di fiducia per il registratore di cassa</h1>
-          <p class="lead">Vendita, noleggio e assistenza. Ti affianchiamo nella scelta, nell’installazione e dopo, quando il banco è in funzione.</p>
+          <h1>Registratore di cassa a Ciampino: vendita, noleggio e assistenza</h1>
+          <p class="lead">Il tuo partner di fiducia per il registratore di cassa. Vendita, noleggio e assistenza: ti affianchiamo nella scelta, nell’installazione e dopo, quando il banco è in funzione.</p>
           <div class="hero-actions">
             <a class="btn" href="/contatti" title="Contatti e preventivo">Richiedi un preventivo</a>
             <a class="btn btn-line" data-track="whatsapp" href="<?= e(wa_link('Buongiorno, vorrei un preventivo per un sistema di cassa.')) ?>" target="_blank" rel="noopener">WhatsApp</a>
@@ -113,6 +114,20 @@ $homeAggiornamenti = array_slice(
   </div>
 </section>
 
+<section class="section" aria-label="APE J RT">
+  <div class="wrap split-media split-media-reverse" data-motion="pair">
+    <figure class="apej-photo enter enter-right">
+      <img src="/assets/img/banner/ape-j-rt.png" alt="Registratore telematico RCH APE J RT, con emblema RT e scontrino digitale" title="APE J RT" width="1024" height="768">
+    </figure>
+    <div class="apej-copy enter enter-left">
+      <p class="eyebrow">APE J RT</p>
+      <h2>Stop ai velocizzatori</h2>
+      <p>Pos e scontrini: il fisco mette al bando i software che accelerano l’invio degli scontrini telematici.</p>
+      <p><a class="text-link" href="/aggiornamento/<?= e(apej_banner_slug()) ?>" title="Pos e scontrini: il fisco mette al bando i software velocizzatori">Leggi di più</a></p>
+    </div>
+  </div>
+</section>
+
 <section class="section section-blush" id="attivita">
   <div class="wrap split-media" data-motion="pair">
     <figure class="enter enter-left">
@@ -134,7 +149,7 @@ $homeAggiornamenti = array_slice(
     <div class="enter enter-left">
       <h2>Bar e ristoranti</h2>
       <p>Software gestionali per tutti i tipi di ristorazione: classica, all you can eat, sushi, poké e altre formule.</p>
-      <p><a class="text-link" href="/soluzioni#ristorazione" title="Soluzioni per bar e ristoranti">Soluzioni per la ristorazione</a></p>
+      <p><a class="text-link" href="/landing/bar-ristoranti" title="Cassa e gestionale per bar e ristoranti">Cassa e gestionale per bar e ristoranti</a></p>
     </div>
   </div>
 </section>
@@ -172,7 +187,7 @@ $homeAggiornamenti = array_slice(
   <div class="wrap">
     <h2>Cosa facciamo</h2>
     <ol class="service-index" data-motion="stagger">
-      <li class="enter enter-up"><strong>Vendita e noleggio</strong> di registratori di cassa telematici.</li>
+      <li class="enter enter-up"><strong>Vendita e noleggio</strong> di <a href="/landing/registratori-telematici" title="Registratori di cassa telematici">registratori di cassa telematici</a>.</li>
       <li class="enter enter-up"><strong>Software gestionali</strong> scelti in base al tipo di attività.</li>
       <li class="enter enter-up"><strong>Sistemi POS</strong> per negozi e ristorazione.</li>
       <li class="enter enter-up"><strong>Lettori, terminalini e stampanti</strong> di servizio.</li>

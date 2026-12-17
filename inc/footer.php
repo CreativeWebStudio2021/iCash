@@ -22,7 +22,7 @@ $waGeneric = wa_link('Buongiorno, vorrei informazioni sui vostri registratori di
     </div>
     <div>
       <h2>Pagine</h2>
-      <p><a href="/soluzioni" title="Soluzioni e servizi">Soluzioni</a><br><a href="/prodotti" title="Catalogo prodotti">Prodotti</a><br><a href="/assistenza" title="Assistenza tecnica">Assistenza</a><br><a href="/aggiornamenti" title="Aggiornamenti su registratori e adempimenti">Aggiornamenti</a><br><a href="/mappa-del-sito" title="Mappa del sito">Mappa del sito</a></p>
+      <p><a href="/soluzioni" title="Soluzioni e servizi">Soluzioni</a><br><a href="/landing/registratori-telematici" title="Registratori di cassa telematici">Registratori telematici</a><br><a href="/landing/bar-ristoranti" title="Cassa e gestionale per bar e ristoranti">Bar e ristoranti</a><br><a href="/prodotti" title="Catalogo prodotti">Prodotti</a><br><a href="/assistenza" title="Assistenza tecnica">Assistenza</a><br><a href="/aggiornamenti" title="Aggiornamenti su registratori e adempimenti">Aggiornamenti</a><br><a href="/mappa-del-sito" title="Mappa del sito">Mappa del sito</a></p>
     </div>
     <div>
       <h2>Social</h2>
@@ -56,6 +56,6 @@ $waGeneric = wa_link('Buongiorno, vorrei informazioni sui vostri registratori di
 <script src="https://www.google.com/recaptcha/api.js?render=<?= e(RECAPTCHA_SITE) ?>"></script>
 <script>window.RECAPTCHA_KEY = <?= json_encode(RECAPTCHA_SITE) ?>;</script>
 <?php endif; ?>
-<script src="/assets/js/site.js?v=20261104g"></script>
+<script src="/assets/js/site.js?v=20261217a"></script>
 </body>
 </html>

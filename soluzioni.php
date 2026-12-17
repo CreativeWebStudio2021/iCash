@@ -2,20 +2,23 @@
 declare(strict_types=1);
 require_once __DIR__ . '/inc/config.php';
 $page = 'soluzioni';
-$title = 'Soluzioni per negozi, bar e ristoranti | iCash';
+$title = 'Soluzioni punto cassa: registratori, POS e gestionali | iCash';
 $description = 'Vendita e noleggio di registratori telematici, sistemi POS, gestionali e casse automatiche. Installazione e configurazione per il punto cassa.';
 $canonicalPath = '/soluzioni';
 require __DIR__ . '/inc/header.php';
 ?>
-<?php render_pagetitle('Il sistema giusto per il tipo di banco.', 'Vendita o noleggio, poi installazione e configurazione. Il preventivo si chiede in pagina contatti o su WhatsApp.', [['Home', '/'], ['Soluzioni', null]], 'soluzioni'); ?>
+<?php render_pagetitle('Soluzioni per il punto cassa: registratori, POS e gestionali', 'Il sistema giusto per il tipo di banco. Vendita o noleggio, poi installazione e configurazione. Il preventivo si chiede in pagina contatti o su WhatsApp.', [['Home', '/'], ['Soluzioni', null]], 'soluzioni'); ?>
 <section class="section section-blush">
   <div class="wrap">
     <div class="solution-grid" data-motion="stagger">
-      <a class="solution-card enter enter-up" href="/prodotti?categoria=registratori" title="Registratori di cassa">
-        <img src="/assets/img/prodotti/onda.webp" alt="Registratore telematico RCH Onda RT" title="Registratore telematico RCH Onda RT" width="800" height="600">
-        <h2>Registratori telematici</h2>
+      <article class="solution-card enter enter-up">
+        <a href="/prodotti?categoria=registratori" title="Registratori di cassa">
+          <img src="/assets/img/prodotti/onda.webp" alt="Registratore telematico RCH Onda RT" title="Registratore telematico RCH Onda RT" width="800" height="600">
+          <h2>Registratori telematici</h2>
+        </a>
         <p>Vendita e noleggio di registratori per l’invio dei corrispettivi. Modelli da banco RCH, Custom ed Epson, compatti o con display touch.</p>
-      </a>
+        <p><a class="text-link" href="/landing/registratori-telematici" title="Vendita e noleggio di registratori telematici">Vendita e noleggio dei registratori telematici</a></p>
+      </article>
       <a class="solution-card enter enter-up" href="/prodotti?categoria=touch" title="Sistemi touch e POS">
         <img src="/assets/img/prodotti/daytona.jpeg" alt="Terminale touch Custom" title="Terminale touch Custom" width="800" height="600">
         <h2>POS e gestionali</h2>
@@ -53,7 +56,7 @@ require __DIR__ . '/inc/header.php';
     </figure>
     <div class="enter enter-left">
       <h2>Bar e ristoranti</h2>
-      <p>Software gestionali per tutti i tipi di ristorazione: classica, all you can eat, sushi, poké e altre formule. In sala si aggiungono comande, stampanti e, quando serve, il chiosco.</p>
+      <p>Software gestionali per tutti i tipi di ristorazione: classica, all you can eat, sushi, poké e altre formule. In sala si aggiungono comande, stampanti e, quando serve, il chiosco. Il dettaglio è nella pagina sulla <a href="/landing/bar-ristoranti" title="Cassa e gestionale per bar e ristoranti">cassa e il gestionale per bar e ristoranti</a>.</p>
       <p>Colleghiamo lettori, terminalini e stampanti di comanda, come indicato tra le specializzazioni in presentazione.</p>
       <p class="hero-actions">
         <a class="btn" href="/prodotti?audience=ristorazione" title="Prodotti per bar e ristoranti">Prodotti per la ristorazione</a>

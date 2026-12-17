@@ -119,12 +119,16 @@ function aggiornamento_slug_taken(string $slug, ?int $ignoreId = null): bool
 }
 
 /**
- * @param array{titolo:string,riassunto?:string,testo:string,data_pub:string,immagine:?string,pubblicato:bool,slug?:string} $data
+ * @param array{titolo:string,riassunto?:string,testo:string,data_pub:string,immagine:?string,pubblicato:bool,slug?:string,meta_title?:string} $data
  */
 function aggiornamento_save(?int $id, array $data): int
 {
     require_once __DIR__ . '/prodotti.php';
     $titolo = trim($data['titolo']);
+    $metaTitle = trim((string) ($data['meta_title'] ?? ''));
+    if (mb_strlen($metaTitle) > 52) {
+        $metaTitle = rtrim(mb_substr($metaTitle, 0, 52));
+    }
     $riassunto = trim((string) ($data['riassunto'] ?? ''));
     if (mb_strlen($riassunto) > 320) {
         $riassunto = rtrim(mb_substr($riassunto, 0, 319)) . '…';
@@ -162,12 +166,13 @@ function aggiornamento_save(?int $id, array $data): int
 
     if ($id === null) {
         $st = db()->prepare(
-            'INSERT INTO aggiornamenti (slug, titolo, riassunto, testo, data_pub, immagine, pubblicato, fisso, created_at, updated_at)
-             VALUES (:slug, :titolo, :riassunto, :testo, :data_pub, :immagine, :pubblicato, 0, :created_at, :updated_at)'
+            'INSERT INTO aggiornamenti (slug, titolo, meta_title, riassunto, testo, data_pub, immagine, pubblicato, fisso, created_at, updated_at)
+             VALUES (:slug, :titolo, :meta_title, :riassunto, :testo, :data_pub, :immagine, :pubblicato, 0, :created_at, :updated_at)'
         );
         $st->execute([
             ':slug' => $slug,
             ':titolo' => $titolo,
+            ':meta_title' => $metaTitle,
             ':riassunto' => $riassunto,
             ':testo' => $testo,
             ':data_pub' => $dataPub,
@@ -180,13 +185,14 @@ function aggiornamento_save(?int $id, array $data): int
     } else {
         $st = db()->prepare(
             'UPDATE aggiornamenti SET
-                slug = :slug, titolo = :titolo, riassunto = :riassunto, testo = :testo, data_pub = :data_pub,
+                slug = :slug, titolo = :titolo, meta_title = :meta_title, riassunto = :riassunto, testo = :testo, data_pub = :data_pub,
                 immagine = :immagine, pubblicato = :pubblicato, updated_at = :updated_at
              WHERE id = :id AND COALESCE(fisso, 0) = 0'
         );
         $st->execute([
             ':slug' => $slug,
             ':titolo' => $titolo,
+            ':meta_title' => $metaTitle,
             ':riassunto' => $riassunto,
             ':testo' => $testo,
             ':data_pub' => $dataPub,

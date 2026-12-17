@@ -356,3 +356,37 @@ function render_blocchi(array $product): void
         echo '</div></section>';
     }
 }
+
+/** @return array{href:string,anchor:string,title:string}|null */
+function prodotto_approfondisci(string $id): ?array
+{
+    $registratori = [
+        'rch-ape3', 'rch-onda', 'rch-print30', 'rch-walle', 'rch-walle-digital',
+        'custom-bigplus', 'custom-fusion', 'custom-daytona', 'rch-at15-print',
+        'epson-fp81', 'custom-digitale',
+    ];
+    $ristorazione = ['rch-at15', 'sunmi-k2', 'rch-print30-nf'];
+    $contante = ['glory-ci5', 'cassetto-flip-flop', 'portamonete'];
+    if (in_array($id, $registratori, true)) {
+        return [
+            'href' => '/landing/registratori-telematici',
+            'anchor' => 'registratori di cassa telematici',
+            'title' => 'Registratori di cassa telematici',
+        ];
+    }
+    if (in_array($id, $ristorazione, true)) {
+        return [
+            'href' => '/landing/bar-ristoranti',
+            'anchor' => 'soluzioni per bar e ristoranti',
+            'title' => 'Soluzioni per bar e ristoranti',
+        ];
+    }
+    if (str_starts_with($id, 'cashmatic-') || in_array($id, $contante, true)) {
+        return [
+            'href' => '/soluzioni',
+            'anchor' => 'casse automatiche e gestione del contante',
+            'title' => 'Casse automatiche e gestione del contante',
+        ];
+    }
+    return null;
+}

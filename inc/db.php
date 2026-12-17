@@ -46,6 +46,9 @@ function db_migrate(PDO $pdo): void
     if (!in_array('riassunto', $names, true)) {
         $pdo->exec('ALTER TABLE aggiornamenti ADD COLUMN riassunto TEXT NOT NULL DEFAULT \'\'');
     }
+    if (!in_array('meta_title', $names, true)) {
+        $pdo->exec('ALTER TABLE aggiornamenti ADD COLUMN meta_title TEXT NOT NULL DEFAULT \'\'');
+    }
     $pdo->exec('CREATE INDEX IF NOT EXISTS idx_aggiornamenti_data ON aggiornamenti (data_pub DESC, id DESC)');
 
     $fixedSlugs = [

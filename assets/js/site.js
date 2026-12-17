@@ -8,6 +8,25 @@
     });
   }
 
+  document.querySelectorAll('.nav-item').forEach(function (item) {
+    var btn = item.querySelector('.nav-sub-toggle');
+    if (!btn) return;
+    function setOpen(open) {
+      item.classList.toggle('is-open', open);
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    }
+    btn.addEventListener('click', function (ev) {
+      ev.stopPropagation();
+      setOpen(!item.classList.contains('is-open'));
+    });
+    item.addEventListener('keydown', function (ev) {
+      if (ev.key === 'Escape') {
+        setOpen(false);
+        btn.focus();
+      }
+    });
+  });
+
   var filterBar = document.querySelector('.filters');
   var products = document.querySelectorAll('.product-card');
   var emptyMsg = document.querySelector('.filter-empty');

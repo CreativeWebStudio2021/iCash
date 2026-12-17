@@ -78,6 +78,11 @@ $pdf = trim((string) ($p['pdf'] ?? ''));
     </aside>
     <div class="detail-body enter enter-right">
       <?php render_blocchi($p); ?>
+      <?php
+      $more = prodotto_approfondisci($id);
+      if ($more !== null): ?>
+        <p class="product-more"><strong>Approfondisci.</strong> <a class="text-link" href="<?= e($more['href']) ?>" title="<?= e($more['title']) ?>"><?= e($more['anchor']) ?></a></p>
+      <?php endif; ?>
       <?php if ($pdf !== ''): ?>
         <section class="block block-scheda">
           <h2 class="block-title">Scheda tecnica PDF</h2>
