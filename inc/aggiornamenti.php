@@ -79,7 +79,7 @@ function aggiornamenti_altri(string $excludeSlug, int $limit = 5): array
 {
     $st = db()->prepare(
         'SELECT * FROM aggiornamenti
-         WHERE pubblicato = 1 AND COALESCE(fisso, 0) = 0 AND slug != :slug
+         WHERE pubblicato = 1 AND slug != :slug
          ORDER BY data_pub DESC, id DESC
          LIMIT ' . (int) $limit
     );

@@ -23,7 +23,7 @@
             {
                 "type": "testo",
                 "titolo": "Descrizione",
-                "testo": "Registratore telematico Android con doppio display touch, indicato in scheda per negozi, ristorazione, alimentari, beauty, hospitality e servizi."
+                "testo": "<p>RCH APE 3 RT è un registratore di cassa telematico touch con sistema Android, pensato per chi vuole al banco uno strumento moderno e completo. L’operatore lavora su un display touch da 10,1 pollici, mentre il cliente vede l’importo su un secondo display touch da 4 pollici.</p>\n<p>La stampante termica da 80 mm con taglierina automatica regge i ritmi di un banco affollato. La connettività è ampia: rete cablata, Wi-Fi, Bluetooth e rete mobile, oltre alle porte per cassetto, lettore di codici a barre e altre periferiche. Il lettore contactless lato cliente e la fotocamera per i codici a barre completano la dotazione.</p>\n<p>APE 3 RT si collega ai servizi cloud di RCH per la gestione a distanza, la fatturazione elettronica e i pagamenti. È indicato per negozi, alimentari, ristorazione, centri estetici, strutture ricettive e attività di servizi.</p>\n<p><strong>Perché sceglierlo</strong></p>\n<ul>\n<li>Display touch ampio e display cliente interattivo.</li>\n<li>Pronto per fatturazione elettronica e pagamenti tramite i servizi RCH.</li>\n<li>Adatto anche ad attività con molti articoli o più operatori.</li>\n</ul>\n<p>Lo forniamo in vendita o a noleggio, con installazione, configurazione e <a href=\"/assistenza\" title=\"Assistenza registratori di cassa\">assistenza registratori di cassa</a>.</p>"
             },
             {
                 "type": "elenco",
@@ -72,7 +72,9 @@
                 "alt": "RCH APE 3 RT — pagina 3 della scheda tecnica"
             }
         ],
-        "scheda_testo": ""
+        "scheda_testo": "",
+        "meta_title": "RCH APE 3 RT: registratore di cassa telematico touch | iCash",
+        "meta_description": "RCH APE 3 RT, registratore telematico Android con doppio display touch e stampante da 80 mm. Vendita, noleggio e installazione a Ciampino e Roma."
     },
     {
         "id": "rch-onda",
@@ -96,7 +98,7 @@
             {
                 "type": "testo",
                 "titolo": "Descrizione",
-                "testo": "Registratore telematico RCH della linea Onda RT, proposto per il punto cassa di negozi, bar e ristoranti."
+                "testo": "<p>RCH Onda RT è un registratore di cassa telematico per il punto cassa di negozi, bar e ristoranti. Emette il documento commerciale e invia ogni giorno i corrispettivi all’Agenzia delle Entrate, senza complicazioni per chi lo usa.</p>\n<p>È una scelta concreta per chi cerca un registratore affidabile, semplice da usare e adatto al lavoro quotidiano al banco. Si abbina ai servizi RCH per la fatturazione elettronica, i pagamenti e la gestione dei dati di vendita da remoto.</p>\n<p>È indicato per ristorazione, alimentari, negozi, centri estetici e attività di servizi.</p>\n<p><strong>Perché sceglierlo</strong></p>\n<ul>\n<li>Registratore telematico essenziale per un solo punto cassa.</li>\n<li>Compatibile con fatturazione elettronica e pagamenti tramite i servizi RCH.</li>\n<li>Facile da usare anche per chi cambia spesso personale al banco.</li>\n</ul>\n<p>Lo forniamo in vendita o a noleggio, con installazione e configurazione. Scopri anche gli altri <a href=\"/landing/registratori-telematici\" title=\"Registratori di cassa telematici\">registratori di cassa telematici</a> del nostro catalogo.</p>"
             },
             {
                 "type": "elenco",
@@ -131,7 +133,9 @@
                 "alt": "RCH Onda RT — pagina 3 della scheda tecnica"
             }
         ],
-        "scheda_testo": ""
+        "scheda_testo": "",
+        "meta_title": "RCH Onda RT: registratore di cassa telematico | iCash",
+        "meta_description": "RCH Onda RT, registratore di cassa telematico per negozi, bar e ristoranti, compatibile con i servizi RCH. Vendita, noleggio e installazione."
     },
     {
         "id": "rch-print30",
@@ -401,7 +405,7 @@
             {
                 "type": "testo",
                 "titolo": "Descrizione",
-                "testo": "Registratore touch RT della linea Custom Fusion, per un punto cassa con schermo e ingombro da banco."
+                "testo": "<p>Custom Fusion è un sistema touch con funzione di registratore telematico: unisce in una sola postazione lo schermo per lavorare e la parte fiscale per emettere il documento commerciale e inviare i corrispettivi.</p>\n<p>È pensato per chi vuole un punto cassa ordinato, con un solo apparecchio sul banco al posto di registratore, monitor e computer separati. L’interfaccia touch rende veloci le battute e la ricerca degli articoli, anche nei momenti di maggiore affluenza.</p>\n<p>È adatto al banco di un negozio e al banco di un bar, dove spazio e rapidità contano.</p>\n<p><strong>Perché sceglierlo</strong></p>\n<ul>\n<li>Schermo touch e registratore telematico in un’unica postazione.</li>\n<li>Ingombro contenuto sul banco.</li>\n<li>Adatto sia a negozi sia a bar.</li>\n</ul>\n<p>Lo forniamo in vendita o a noleggio, con installazione e configurazione. Scopri gli altri <a href=\"/landing/registratori-telematici\" title=\"Registratori di cassa telematici\">registratori di cassa telematici</a> o le soluzioni per <a href=\"/landing/bar-ristoranti\" title=\"Cassa e gestionale per bar e ristoranti\">bar e ristoranti</a>.</p>"
             },
             {
                 "type": "elenco",
@@ -414,7 +418,9 @@
         ],
         "gallery": [],
         "pdf": "",
-        "scheda_testo": ""
+        "scheda_testo": "",
+        "meta_title": "Custom Fusion: registratore di cassa touch RT | iCash",
+        "meta_description": "Custom Fusion, sistema touch con funzione di registratore telematico per banco negozio e bar. Vendita, noleggio, installazione e assistenza."
     },
     {
         "id": "custom-daytona",
@@ -575,7 +581,7 @@
             {
                 "type": "testo",
                 "titolo": "Descrizione",
-                "testo": "Registratore di cassa Epson FP-81, da banco."
+                "testo": "<p>Epson FP-81 è il registratore di cassa Epson del nostro catalogo: un apparecchio da banco per emettere il documento commerciale e inviare i corrispettivi all’Agenzia delle Entrate.</p>\n<p>Epson è un marchio conosciuto per l’affidabilità delle sue stampanti, e FP-81 porta questa esperienza sul punto cassa. È una soluzione adatta a chi cerca un registratore di cassa Epson solido, da usare ogni giorno al banco.</p>\n<p>iCash è fornitore ufficiale Epson: ci occupiamo di installazione, configurazione e assistenza.</p>\n<p><strong>Perché sceglierlo</strong></p>\n<ul>\n<li>Marchio Epson, con assistenza diretta di iCash.</li>\n<li>Formato da banco per il punto cassa.</li>\n<li>Collegabile alle periferiche del punto vendita.</li>\n</ul>\n<p>Lo forniamo in vendita o a noleggio. Scopri gli altri <a href=\"/landing/registratori-telematici\" title=\"Registratori di cassa telematici\">registratori di cassa telematici</a> del nostro catalogo.</p>"
             },
             {
                 "type": "elenco",
@@ -588,7 +594,9 @@
         ],
         "gallery": [],
         "pdf": "",
-        "scheda_testo": ""
+        "scheda_testo": "",
+        "meta_title": "Epson FP-81: registratore di cassa telematico Epson | iCash",
+        "meta_description": "Registratore di cassa Epson FP-81 da banco, per emettere il documento commerciale e inviare i corrispettivi. Vendita, noleggio e assistenza."
     },
     {
         "id": "custom-digitale",
@@ -680,7 +688,7 @@
             {
                 "type": "testo",
                 "titolo": "Descrizione",
-                "testo": "Cassa automatica Cashmatic 460, il formato più compatto della gamma da banco."
+                "testo": "<p>Cashmatic 460 è la cassa automatica più compatta della gamma da banco Cashmatic. Il cliente inserisce banconote e monete, la macchina conta l’importo e restituisce il resto in automatico: l’operatore non tocca il contante.</p>\n<p>Con una cassa automatica si riducono gli errori nel dare il resto e le differenze di cassa a fine giornata. Il contante resta chiuso nella macchina e la chiusura del turno è più rapida. Chi sta al banco ha le mani libere per servire e non deve passare dal denaro al cibo o ai prodotti.</p>\n<p>Le dimensioni contenute la rendono adatta a bar, panifici, negozi e attività con poco spazio sul banco.</p>\n<p><strong>Perché sceglierla</strong></p>\n<ul>\n<li>Il formato più compatto della gamma da banco.</li>\n<li>Incasso e resto automatici, senza contatto con il contante.</li>\n<li>Meno errori e chiusure di cassa più veloci.</li>\n</ul>\n<p>Se gestisci volumi di contante maggiori, guarda anche <a href=\"/prodotto/cashmatic-860\" title=\"Scheda Cashmatic 860\">Cashmatic 860</a>. La forniamo in vendita o a noleggio, con installazione e configurazione insieme al tuo punto cassa.</p>"
             },
             {
                 "type": "elenco",
@@ -694,7 +702,9 @@
         ],
         "gallery": [],
         "pdf": "",
-        "scheda_testo": ""
+        "scheda_testo": "",
+        "meta_title": "Cashmatic 460: cassa automatica compatta da banco | iCash",
+        "meta_description": "Cashmatic 460, la cassa automatica più compatta della gamma da banco: incassa e dà il resto in automatico. Vendita, noleggio e installazione."
     },
     {
         "id": "cashmatic-860",
@@ -718,7 +728,7 @@
             {
                 "type": "testo",
                 "titolo": "Descrizione",
-                "testo": "Cassa automatica Cashmatic 860 per incasso e resto del contante, da banco."
+                "testo": "<p>Cashmatic 860 è una cassa automatica da banco per incassare e dare il resto in contanti senza che l’operatore tocchi il denaro. Il cliente paga direttamente nella macchina, che verifica l’importo e restituisce il resto.</p>\n<p>La gestione automatica del contante riduce gli errori nel resto e le differenze di cassa, rende più veloce la chiusura del turno e tiene il denaro al sicuro dentro la macchina. Il personale può dedicarsi al cliente, con più igiene al banco.</p>\n<p>È indicata per bar, ristoranti, negozi e attività dove il contante pesa ancora sugli incassi di ogni giorno.</p>\n<p><strong>Perché sceglierla</strong></p>\n<ul>\n<li>Incasso e resto automatici per il banco.</li>\n<li>Meno errori, meno ammanchi, chiusure più rapide.</li>\n<li>Più igiene e sicurezza nella gestione del denaro.</li>\n</ul>\n<p>Ti aiutiamo a scegliere tra i modelli della gamma, dalla compatta <a href=\"/prodotto/cashmatic-460\" title=\"Scheda Cashmatic 460\">Cashmatic 460</a> alla <a href=\"/prodotto/cashmatic-1060\" title=\"Scheda Cashmatic 1060\">Cashmatic 1060</a>, in base al contante che gestisci. La forniamo in vendita o a noleggio, con installazione e configurazione.</p>"
             },
             {
                 "type": "elenco",
@@ -732,7 +742,9 @@
         ],
         "gallery": [],
         "pdf": "",
-        "scheda_testo": ""
+        "scheda_testo": "",
+        "meta_title": "Cashmatic 860: cassa automatica da banco | iCash",
+        "meta_description": "Cashmatic 860, cassa automatica da banco per incasso e resto del contante. Vendita, noleggio, installazione e assistenza a Ciampino e Roma."
     },
     {
         "id": "cashmatic-1060",

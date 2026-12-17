@@ -250,14 +250,14 @@ function scheda_testo_clean(string $text): string
     return trim($text);
 }
 
-/** HTML semplificato per blocchi testo: p, br, strong, em, ul, ol, li, a[href]. */
+/** HTML semplificato per blocchi testo: h2, p, br, strong, em, ul, ol, li, a[href]. */
 function html_sanitize_rich(string $html): string
 {
     $html = trim($html);
     if ($html === '') {
         return '';
     }
-    $allowed = '<p><br><strong><b><em><i><ul><ol><li><a>';
+    $allowed = '<h2><p><br><strong><b><em><i><ul><ol><li><a>';
     $html = strip_tags($html, $allowed);
     $html = preg_replace('/\son\w+\s*=\s*("[^"]*"|\'[^\']*\'|[^\s>]+)/iu', '', $html) ?? $html;
     $html = preg_replace_callback(
@@ -292,7 +292,7 @@ function rich_text_html(string $raw): string
     if ($raw === '') {
         return '';
     }
-    if (preg_match('/<(p|ul|ol|li|strong|em|b|i|a|br)\b/i', $raw)) {
+    if (preg_match('/<(h2|p|ul|ol|li|strong|em|b|i|a|br)\b/i', $raw)) {
         return html_sanitize_rich($raw);
     }
     $paras = preg_split("/\n{2,}/", $raw) ?: [];

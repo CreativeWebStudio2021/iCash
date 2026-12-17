@@ -5,7 +5,7 @@ require_once __DIR__ . '/../inc/prodotti.php';
 require_once __DIR__ . '/../inc/form.php';
 $page = 'landing';
 $title = 'Registratori di cassa telematici, vendita e noleggio | iCash';
-$description = 'Vendita e noleggio di registratori di cassa telematici RCH, Custom ed Epson. Installazione, configurazione e preventivo iCash, senza acquisto online.';
+$description = 'Registratori di cassa telematici RCH, Custom ed Epson in vendita e noleggio, con installazione e assistenza. Sede a Ciampino, interventi a Roma.';
 $canonicalPath = '/landing/registratori-telematici';
 require __DIR__ . '/../inc/header.php';
 $ids = ['rch-ape3', 'rch-onda', 'custom-bigplus', 'epson-fp81'];
@@ -37,13 +37,21 @@ $wa = wa_link('Buongiorno, vorrei un preventivo per un registratore di cassa tel
       </article>
       <article class="solution-card">
         <h2>Vendita o noleggio</h2>
-        <p>Entrambe le formule sono previste. Durata, canone e condizioni si definiscono nel preventivo, non in questa pagina.</p>
+        <p>I registratori di cassa telematici sono disponibili in vendita o a noleggio. Con l’acquisto l’apparecchio è tuo; con il noleggio paghi un canone e puoi includere l’assistenza. Durata, canone e condizioni si definiscono nel preventivo.</p>
       </article>
       <article class="solution-card">
         <h2>Installazione inclusa</h2>
         <p>Posizionamento, collegamento di cassetto e periferiche, configurazione e prova con chi userà la cassa tutti i giorni.</p>
       </article>
     </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap prose">
+    <h2 class="section-title-sm">Cos’è un registratore di cassa telematico</h2>
+    <p>Il registratore telematico, o RT, memorizza ogni vendita, emette il documento commerciale al posto del vecchio scontrino fiscale e invia ogni giorno i corrispettivi all’Agenzia delle Entrate. È lo strumento richiesto alla quasi totalità dei commercianti al dettaglio e delle attività di somministrazione.</p>
+    <p>Un registratore di cassa telematico si collega a Internet tramite la rete del locale e conserva i dati anche se la connessione si interrompe per qualche ora. Ci occupiamo noi di attivazione e messa in servizio.</p>
   </div>
 </section>
 
@@ -72,6 +80,20 @@ $wa = wa_link('Buongiorno, vorrei un preventivo per un registratore di cassa tel
       </ol>
     </article>
     </div>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="wrap prose">
+    <h2 class="section-title-sm">Quale registratore telematico scegliere</h2>
+    <p>La scelta dipende da quante vendite fai, da quanti reparti ti servono e da cosa deve collegarsi alla cassa.</p>
+    <ul class="pair-list">
+      <li><strong>Negozio con un solo banco</strong>: un registratore telematico compatto, come <a href="/prodotto/rch-onda" title="Scheda RCH Onda RT">RCH Onda RT</a>, con cassetto e lettore di codici a barre.</li>
+      <li><strong>Negozio con catalogo ampio o più operatori</strong>: un registratore touch come <a href="/prodotto/rch-ape3" title="Scheda RCH APE 3 RT">RCH APE 3 RT</a>, con gestione di articoli e listini.</li>
+      <li><strong>Bar e ristoranti</strong>: registratore al banco collegato al gestionale e alle stampanti delle comande. Vedi la nostra soluzione di <a href="/landing/bar-ristoranti" title="Cassa e gestionale per bar e ristoranti">cassa e gestionale per bar e ristoranti</a>.</li>
+      <li><strong>Più punti cassa</strong>: una stampante fiscale RT collegata a PC POS o tablet, con un unico gestionale.</li>
+    </ul>
+    <p>Nella proposta indichiamo il modello RCH, Custom o Epson e solo le periferiche che servono davvero.</p>
   </div>
 </section>
 
@@ -118,6 +140,13 @@ $wa = wa_link('Buongiorno, vorrei un preventivo per un registratore di cassa tel
   </div>
 </section>
 
+<section class="section">
+  <div class="wrap prose">
+    <h2 class="section-title-sm">Collegamento tra POS e registratore telematico</h2>
+    <p>Chi usa un registratore telematico e accetta pagamenti con carta deve collegare i propri POS al registratore. Non serve un nuovo apparecchio: il collegamento è un abbinamento tra il registratore e i POS, da registrare sul portale “Fatture e corrispettivi” dell’Agenzia delle Entrate. Se hai un registratore iCash, ti aiutiamo a verificare che sia tutto in regola.</p>
+  </div>
+</section>
+
 <section class="section contact-page" id="modulo">
   <div class="wrap contact-grid" data-motion="pair">
     <div class="enter enter-left">
@@ -148,6 +177,17 @@ $wa = wa_link('Buongiorno, vorrei un preventivo per un registratore di cassa tel
         </div>
       </div>
     </aside>
+  </div>
+</section>
+
+<section class="section section-blush">
+  <div class="wrap prose">
+    <h2 class="section-title-sm">Domande frequenti</h2>
+    <p><strong>Quanto costa un registratore di cassa telematico?</strong> Dipende dal modello, dalle periferiche e dalla formula, vendita o noleggio. Non pubblichiamo listini: il preventivo arriva dopo aver capito cosa ti serve.</p>
+    <p><strong>Quanto tempo serve per installarlo?</strong> Dopo l’accettazione della proposta concordiamo la data d’installazione. Il giorno dell’intervento posizioniamo l’apparecchio, lo configuriamo e facciamo una prova con chi lo userà.</p>
+    <p><strong>Serve un nuovo registratore per collegare il POS?</strong> No. Il collegamento tra POS e registratore telematico si fa online, abbinando i dispositivi sul portale dell’Agenzia delle Entrate.</p>
+    <p><strong>Ogni quanto va verificato il registratore telematico?</strong> La verificazione periodica va fatta ogni due anni da un tecnico abilitato. Ne parliamo nella pagina dedicata all’<a href="/assistenza" title="Assistenza registratori di cassa">assistenza registratori di cassa</a>.</p>
+    <p><strong>Posso passare da un vecchio registratore a uno telematico?</strong> Sì. Ci occupiamo della sostituzione e della configurazione del nuovo apparecchio.</p>
   </div>
 </section>
 

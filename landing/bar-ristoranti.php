@@ -5,7 +5,7 @@ require_once __DIR__ . '/../inc/prodotti.php';
 require_once __DIR__ . '/../inc/form.php';
 $page = 'landing';
 $title = 'Cassa e gestionale per bar e ristoranti | iCash';
-$description = 'Sistemi di cassa e gestionali per bar e ristoranti: banco telematico, comande, stampanti e ordine in autonomia. Preventivo iCash, senza acquisto online.';
+$description = 'Registratore di cassa, gestionale, palmari comande e stampanti per bar e ristoranti, anche sushi e all you can eat. Vendita, noleggio e assistenza.';
 $canonicalPath = '/landing/bar-ristoranti';
 require __DIR__ . '/../inc/header.php';
 $ids = ['rch-at15-print', 'custom-fusion', 'kiosk', 'cashmatic-860'];
@@ -58,6 +58,28 @@ $wa = wa_link('Buongiorno, vorrei un preventivo per cassa e gestionale per bar o
         <li><strong>Avvio</strong> — installazione, configurazione e prova con il personale di sala.</li>
       </ul>
     </div>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="wrap prose">
+    <h2 class="section-title-sm">Registratore di cassa per bar</h2>
+    <p>Al bar la cassa lavora senza pause: battute veloci, tasti rapidi per caffè e consumazioni, scontrino immediato. Proponiamo <a href="/landing/registratori-telematici" title="Registratori di cassa telematici">registratori telematici</a> touch o compatti, con cassetto e collegamento al POS per i pagamenti con carta. Per i locali con molto contante si può aggiungere una <a href="/soluzioni" title="Casse automatiche e gestione del contante">cassa automatica Cashmatic</a>, che incassa e dà il resto senza che l’operatore tocchi il denaro.</p>
+
+    <h2 class="section-title-sm">Registratore di cassa per ristorante</h2>
+    <p>In un ristorante il registratore di cassa è collegato al gestionale: il conto del tavolo arriva alla cassa con tutte le portate già inserite in sala. Si possono dividere i conti, gestire coperti e servizio, emettere il documento commerciale o la fattura. Installiamo registratori telematici RCH, Custom ed Epson configurati per il lavoro del locale.</p>
+
+    <h2 class="section-title-sm">Gestionale e software cassa per ristorante</h2>
+    <p>Il gestionale ristorante tiene insieme ordini, tavoli, menu e incassi. Il software che proponiamo è pensato per la ristorazione classica, l’all you can eat, il sushi, il poké e le altre formule del food. Dalla stessa postazione segui il servizio, le vendite e le chiusure di cassa.</p>
+
+    <h2 class="section-title-sm">Palmari per le comande al tavolo</h2>
+    <p>Con un palmare comande il cameriere prende l’ordine al tavolo e lo invia subito a cucina e bar, senza passare dalla cassa. Si riducono errori e tempi d’attesa, e il conto è già pronto quando il cliente chiede di pagare. Tra i terminali che proponiamo per la sala c’è <a href="/prodotto/rch-at15" title="Scheda RCH AT15 Slim">RCH AT15</a>.</p>
+
+    <h2 class="section-title-sm">Stampante comande per la cucina</h2>
+    <p>Ogni comanda arriva stampata nel reparto giusto: cucina, pizzeria, bar. Le stampanti di servizio si collegano al gestionale e reggono il ritmo del servizio, anche negli ambienti caldi e umidi della cucina.</p>
+
+    <h2 class="section-title-sm">Software per sushi e all you can eat</h2>
+    <p>Nei locali all you can eat servono ordini rapidi, attenzione ai coperti e comande che arrivano in cucina in modo ordinato. Il nostro gestionale food è pensato anche per queste formule, dal sushi al poké: ordini al tavolo, comande e conto restano collegati.</p>
   </div>
 </section>
 
@@ -135,6 +157,15 @@ $wa = wa_link('Buongiorno, vorrei un preventivo per cassa e gestionale per bar o
         </div>
       </div>
     </aside>
+  </div>
+</section>
+
+<section class="section section-blush">
+  <div class="wrap prose">
+    <h2 class="section-title-sm">Domande frequenti</h2>
+    <p><strong>Posso aggiungere i palmari in un secondo momento?</strong> Sì. Si può partire dal registratore al banco e aggiungere comande, palmari e stampanti di cucina quando servono.</p>
+    <p><strong>Il gestionale funziona anche con il POS per le carte?</strong> Sì. Il POS va anche collegato al registratore telematico sul portale dell’Agenzia delle Entrate: ti aiutiamo a verificare che sia tutto in regola.</p>
+    <p><strong>Fate assistenza durante il servizio?</strong> Orari e modalità dell’assistenza si concordano nel contratto. Trovi i dettagli nella pagina <a href="/assistenza" title="Assistenza registratori di cassa">assistenza registratori di cassa</a>.</p>
   </div>
 </section>
 

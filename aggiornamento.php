@@ -27,12 +27,10 @@ $testo = (string) $item['testo'];
 $img = trim((string) ($item['immagine'] ?? ''));
 $isFisso = aggiornamento_is_fisso($item);
 $dataLabel = $isFisso ? '' : aggiornamento_data_label((string) $item['data_pub']);
-$altri = aggiornamenti_altri((string) $item['slug'], 5);
-$evidenza = prodotti_evidenza();
-
 $page = 'aggiornamenti';
 $title = ($metaTitle !== '' ? $metaTitle : $titolo) . ' | iCash';
-$description = aggiornamento_excerpt($testo, 155);
+$riassunto = trim((string) ($item['riassunto'] ?? ''));
+$description = $riassunto !== '' ? $riassunto : aggiornamento_excerpt($testo, 155);
 $canonicalPath = '/aggiornamento/' . rawurlencode((string) $item['slug']);
 require __DIR__ . '/inc/header.php';
 
@@ -63,52 +61,7 @@ require __DIR__ . '/inc/header.php';
       </p>
     </article>
 
-    <aside class="news-sidebar">
-      <section class="news-side-block">
-        <h2>Ultimi aggiornamenti</h2>
-        <?php if ($altri === []): ?>
-          <p class="news-side-empty">Nessun altro articolo.</p>
-        <?php else: ?>
-          <ul class="news-side-list">
-            <?php foreach ($altri as $a): ?>
-              <li>
-                <a href="/aggiornamento/<?= e((string) $a['slug']) ?>" title="<?= e((string) $a['titolo']) ?>">
-                  <time datetime="<?= e((string) $a['data_pub']) ?>"><?= e(aggiornamento_data_label((string) $a['data_pub'])) ?></time>
-                  <strong><?= e((string) $a['titolo']) ?></strong>
-                </a>
-              </li>
-            <?php endforeach; ?>
-          </ul>
-        <?php endif; ?>
-        <a class="text-link" href="/aggiornamenti">Vedi tutti</a>
-      </section>
-
-      <section class="news-side-block">
-        <h2>Prodotti in evidenza</h2>
-        <?php if ($evidenza === []): ?>
-          <p class="news-side-empty">Nessun prodotto in evidenza.</p>
-        <?php else: ?>
-          <ul class="news-side-products">
-            <?php foreach ($evidenza as $p):
-                $label = prodotto_label($p);
-                ?>
-              <li>
-                <a href="/prodotto/<?= e((string) $p['id']) ?>" title="Scheda <?= e($label) ?>">
-                  <?php if (!empty($p['image'])): ?>
-                    <img src="<?= e((string) $p['image']) ?>" alt="<?= e((string) ($p['alt'] ?? $label)) ?>" width="72" height="54" loading="lazy">
-                  <?php endif; ?>
-                  <span>
-                    <em><?= e((string) $p['brand']) ?></em>
-                    <strong><?= e((string) $p['model']) ?></strong>
-                  </span>
-                </a>
-              </li>
-            <?php endforeach; ?>
-          </ul>
-        <?php endif; ?>
-        <a class="text-link" href="/prodotti">Catalogo completo</a>
-      </section>
-    </aside>
+    <?php $sidebarExcludeSlug = (string) $item['slug']; require __DIR__ . '/inc/sidebar-news.php'; ?>
   </div>
 </section>
 <?php require __DIR__ . '/inc/footer.php';
