@@ -257,9 +257,14 @@ function html_sanitize_rich(string $html): string
     if ($html === '') {
         return '';
     }
+    $html = preg_replace('/<!--.*?-->/s', '', $html) ?? $html;
+    $html = preg_replace('/<(style|script|head|meta|link|title)\b[^>]*>.*?<\/\1>/is', '', $html) ?? $html;
+    // I blocchi scartati (div di Word o dell’editor) devono lasciare l’a capo.
+    $html = preg_replace('/<\s*\/?\s*(div|h1|h3|h4|h5|h6|blockquote|section|article)\b[^>]*>/iu', '[[B]]', $html) ?? $html;
     $allowed = '<h2><p><br><strong><b><em><i><ul><ol><li><a>';
     $html = strip_tags($html, $allowed);
-    $html = preg_replace('/\son\w+\s*=\s*("[^"]*"|\'[^\']*\'|[^\s>]+)/iu', '', $html) ?? $html;
+    $html = preg_replace('/<(p|h2|ul|ol|li|strong|em|b|i)\b[^>]*>/iu', '<$1>', $html) ?? $html;
+    $html = preg_replace('/<br\b[^>]*>/iu', '<br>', $html) ?? $html;
     $html = preg_replace_callback(
         '/<a\b([^>]*)>/iu',
         static function (array $m): string {
@@ -282,6 +287,13 @@ function html_sanitize_rich(string $html): string
     ) ?? $html;
     $html = str_ireplace(['<b>', '</b>'], ['<strong>', '</strong>'], $html);
     $html = str_ireplace(['<i>', '</i>'], ['<em>', '</em>'], $html);
+    $html = preg_replace('/(?:\[\[B\]\]\s*){2,}/', '[[B]]', $html) ?? $html;
+    $html = str_replace('[[B]]', '<br>', $html);
+    $html = preg_replace('/<\/(p|h2|ul|ol)>\s*<br>/iu', '</$1>', $html) ?? $html;
+    $html = preg_replace('/(?:<br>\s*)+(<(?:p|h2|ul|ol)\b)/iu', '$1', $html) ?? $html;
+    $html = preg_replace('/^(?:\s*<br>)+|(?:<br>\s*)+$/iu', '', $html) ?? $html;
+    $html = preg_replace('/(?:<br>\s*){3,}/iu', '<br><br>', $html) ?? $html;
+    $html = preg_replace('/<p>\s*(?:<br>\s*)*<\/p>/iu', '', $html) ?? $html;
     return trim($html);
 }
 

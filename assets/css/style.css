@@ -1381,8 +1381,9 @@ a.news-card:hover {
   width: 100%;
   height: auto;
   display: block;
-  max-height: 420px;
-  object-fit: cover;
+  max-height: none;
+  object-fit: contain;
+  background: #fff;
 }
 .news-detail-date {
   display: inline-block;
@@ -1411,7 +1412,9 @@ a.news-card:hover {
 }
 .news-detail-body p { margin: 0 0 1rem; }
 .news-detail-body ul, .news-detail-body ol { margin: 0 0 1rem; padding-left: 1.25rem; }
-.news-detail-body li { margin: 0 0 0.35rem; }
+.news-detail-body ul { list-style: disc; }
+.news-detail-body ol { list-style: decimal; }
+.news-detail-body li { margin: 0 0 0.35rem; font: inherit; color: inherit; }
 .news-detail-body a { color: var(--magenta-dark); font-weight: 700; }
 .news-detail-back {
   display: flex;

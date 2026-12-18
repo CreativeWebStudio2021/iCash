@@ -122,7 +122,7 @@ admin_layout_start($row ? 'Modifica aggiornamento' : 'Nuovo aggiornamento', 'agg
               </div>
               <div class="rich-area" contenteditable="true" data-rich-area aria-label="Testo aggiornamento"></div>
             </div>
-            <em class="field-hint">Grassetto, corsivo, elenchi e link. Il testo viene salvato in formato semplificato.</em>
+            <em class="field-hint">Gli a capo restano. Grassetto, corsivo, elenchi e link si possono usare. Un testo incollato da Word perde il carattere originale e usa quello del sito.</em>
           </div>
           <label class="field">
             <span>Slug URL <span class="opt">(opzionale)</span></span>
@@ -165,4 +165,4 @@ admin_layout_start($row ? 'Modifica aggiornamento' : 'Nuovo aggiornamento', 'agg
         </section>
       </aside>
     </form>
-<?php admin_layout_end('<script src="/assets/js/admin-rich.js?v=20261109a"></script><script src="/assets/js/admin-filepick.js?v=20261109a"></script>'); ?>
+<?php admin_layout_end('<script src="/assets/js/admin-rich.js?v=20261217e"></script><script src="/assets/js/admin-filepick.js?v=20261109a"></script>'); ?>
